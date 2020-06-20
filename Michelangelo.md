@@ -1,6 +1,6 @@
 Renascimento - Michelangelo
 
-!![1]([https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Daniele_ricciardelli_da_Volterra%2C_ritratto_di_michelangelo.JPG/405px-Daniele_ricciardelli_da_Volterra%2C_ritratto_di_michelangelo.JPG](Michelangelo))
+!![1]![https://super.abril.com.br/wp-content/uploads/2019/05/davinci_michelangelo.png](https://super.abril.com.br/wp-content/uploads/2019/05/davinci_michelangelo.png)
 
 Nascimento	6 de março de 1475
 Caprese, Itália
@@ -10,8 +10,18 @@ Roma
 
 ___________________________
 
-![2]([https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Daniele_ricciardelli_da_Volterra%2C_ritratto_di_michelangelo.JPG/405px-Daniele_ricciardelli_da_Volterra%2C_ritratto_di_michelangelo.JPG](Michelangelo))
+![1](https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Vittoria_Colonna.jpg/469px-Vittoria_Colonna.jpg)
 
 Nome : Vittoria Colonna
 
 Local : Museu Britânico, Londres
+
+
+_________________________________
+
+![https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Michelangelo_Buonarroti_-_The_Last_Judgment_-_detail_010.jpg/800px-Michelangelo_Buonarroti_-_The_Last_Judgment_-_detail_010.jpg](https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Michelangelo_Buonarroti_-_The_Last_Judgment_-_detail_010.jpg/800px-Michelangelo_Buonarroti_-_The_Last_Judgment_-_detail_010.jpg)
+
+
+Nome :  Detalhe do Juízo Final
+
+Local : Capela Sistina, Vaticano
