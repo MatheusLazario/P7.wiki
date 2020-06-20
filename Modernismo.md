@@ -1,13 +1,13 @@
-Henri Matisse
+1 Henri Matisse
 
-Pablo Picasso
+2 Pablo Picasso
 
-Tarsila do Amaral
+3 Tarsila do Amaral
 
-Anita Malfatti
+4 [Anita Malfatti](https://github.com/MatheusLazario/P7/wiki/Anita-Malfatti)
 
-Menotti del Picchia
+5 Menotti del Picchia
 
-Frida Kahlo
+6 Frida Kahlo
 
-Diego Rivera
+7 Diego Rivera
