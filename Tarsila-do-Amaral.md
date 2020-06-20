@@ -1,4 +1,4 @@
-Escola artística: Renascimento
+Escola artística: Modernismo
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Tarsila_do_Amaral%2C_ca._1925.jpg/300px-Tarsila_do_Amaral%2C_ca._1925.jpg)
 
