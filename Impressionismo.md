@@ -1,2 +1,0 @@
-**Impressionismo - Claude Monet**
-
