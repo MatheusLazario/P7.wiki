@@ -15,5 +15,5 @@ Nova Iorque
 
  Nome:Painter and Model
 
- Whitney Museum of American Art ,  Nova York, Estados Unidos.
+Local : Whitney Museum of American Art ,  Nova York, Estados Unidos.
 
