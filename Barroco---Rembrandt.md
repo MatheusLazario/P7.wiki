@@ -6,7 +6,8 @@ Nascimento: 1606
 
 Falecimento: 1669
 
--> ao menos a imagem de 1 quadro, podendo serem apresentados até 3 quadros
+![O Martírio de São Estevão, 1625](https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Rembrandt_Harmensz._van_Rijn_150.jpg/1920px-Rembrandt_Harmensz._van_Rijn_150.jpg)
+
 -> cada quadro apresentado deve conter as informações:
 -> nome do quadro
 -> local onde o quadro se encontra atualmente: nome da instituição e cidade (p.ex.: "Museudo Louvre, Paris")
