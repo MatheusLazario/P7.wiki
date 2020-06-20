@@ -5,6 +5,7 @@ Escola Artística : Renascimento
 
 Nascimento	1 de março de 1445
 Florença
+
 Morte	17 de maio de 1510 (65 anos)
 Florença
 
