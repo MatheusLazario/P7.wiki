@@ -14,3 +14,11 @@ Nome : Painter and Model
 Local: 	Whitney Museum of American Art
 ____________________________________________________
 
+![http://www.museumsyndicate.com/images/1/9755.jpg](http://www.museumsyndicate.com/images/1/9755.jpg)
+
+Nome:Bridge in Paris
+
+local:Whitney Museum of American Art
+
+
+
