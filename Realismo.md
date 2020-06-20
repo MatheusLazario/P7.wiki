@@ -4,4 +4,4 @@
 
 Nome:Painter and Model
 
-Whitney Museum of American Art
+Whitney Museum of American Art ,  Nova York, Estados Unidos.
