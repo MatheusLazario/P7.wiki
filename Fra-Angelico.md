@@ -1,12 +1,13 @@
 Escola Artística: Renascimento
 Ano de Nascimento: 1335
 Ano de falecimento: 1455
-![](https://pt.wikipedia.org/wiki/Ficheiro:Fra_Angelico_Adoration.jpg)
+
+![](http://www.festascristas.com.br/images/o%20a%20-%20fra%20angelico.jpg)
 
 Nome do Quadro: Adoração dos Reis Magos
 Washington, EUA
 
-![](https://pt.wikipedia.org/wiki/Ficheiro:ANGELICO,_Fra_Annunciation,_1437-46_(2236990916).jpg)
+![](https://www.jornaltornado.pt/wp-content/uploads/2019/12/Anunciacao-de-Fra-Angelico-detalhe-900x506.jpg)
 
 Nome do Quadro: Anunciação
 Cortona, Itália
