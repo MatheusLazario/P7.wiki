@@ -4,7 +4,7 @@
 
 **Nascimento:** 1886
 
-**Falecimento: **1957
+**Falecimento:** 1957
 
 ![](https://uploads3.wikiart.org/images/diego-rivera/flower-carrier-1935.jpg!Large.jpg)
 
