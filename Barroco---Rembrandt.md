@@ -1,8 +1,5 @@
 **Barroco - Rembrandt**
 
-
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Sandro_Botticelli_083.jpg/300px-Sandro_Botticelli_083.jpg)
-
 ![](https://images.app.goo.gl/Wndnqje9M92LZJRHA)
 
 Nascimento: 1606 
