@@ -1,6 +1,6 @@
 # Artistas Cubismo 
 
-1
+1 [Alexandra Nechita](https://github.com/MatheusLazario/P7/wiki/Alexandra-Nechita)
 
 2
 
