@@ -1,6 +1,6 @@
 **Diego Rivera**
 
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Farteref.com%2Fartista-da-semana%2Fdiego-rivera-o-lider-do-renascimento-mural-mexicano%2F&psig=AOvVaw0RkEdD-IakfD73t89az_VA&ust=1592764346834000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCMCkhd2DkeoCFQAAAAAdAAAAABAH)
+![](https://uploads4.wikiart.org/images/diego-rivera.jpg!Portrait.jpg)
 
 **Nascimento:** 1886
 
