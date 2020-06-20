@@ -1,4 +1,5 @@
 Rembrandt Harmenszoon van Rijn
+
 Escola Artística: Barroco
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/WLA_metmuseum_Rembrandt_Self-portrait_1660.jpg/250px-WLA_metmuseum_Rembrandt_Self-portrait_1660.jpg)
