@@ -1,1 +1,0 @@
-Escola : artista : 02 
