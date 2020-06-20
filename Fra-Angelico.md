@@ -12,7 +12,7 @@ Washington, EUA
 Nome do Quadro: Anunciação
 Cortona, Itália
 
-![](https://pt.wikipedia.org/wiki/Ficheiro:Angelico,_cortona_poliptych_01.jpg)
+![](https://i.pinimg.com/236x/d8/9c/e8/d89ce8471d7a8a15837397e3e6f83c17--italian-renaissance-renaissance-art.jpg)
 
 Nome do Quadro: Virgem e Menino Entronados com Quadros Santos
 Cortona, Itália
