@@ -2,8 +2,13 @@
 
 -> nome da escola artística
 -> foto
--> ano de nascimento
--> ano de falecimento
+
+https://pt.wikipedia.org/wiki/Ficheiro:WLA_metmuseum_Rembrandt_Self-portrait_1660.jpg
+
+Nascimento: 1606 
+
+Falecimento: 1669
+
 -> ao menos a imagem de 1 quadro, podendo serem apresentados até 3 quadros
 -> cada quadro apresentado deve conter as informações:
 -> nome do quadro
