@@ -1,9 +1,13 @@
--> nome (título da página)
--> nome da escola artística
--> foto
--> ano de nascimento
--> ano de falecimento
--> ao menos a imagem de 1 quadro, podendo serem apresentados até 3 quadros
--> cada quadro apresentado deve conter as informações:
--> nome do quadro
--> local onde o quadro se encontra atualmente: nome da instituição e cidade (p.ex.: "Museudo Louvre, Paris")
+**Renascimento - Fra Angelico**
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Fra_Angelico_portrait.jpg/250px-Fra_Angelico_portrait.jpg)
+
+
+**Ano de nascimento:** 1395
+**Ano de falecimento:** 1455
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Fra_Angelico_Adoration.jpg/1280px-Fra_Angelico_Adoration.jpg)
+
+**Nome do quadro: **Adoração dos Reis Magos 
+
+**Local: **National Gallery, Washington, DC.
