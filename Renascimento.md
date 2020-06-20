@@ -1,6 +1,6 @@
 # Artistas Renascimento
 
-1 Sandro Botticelli
+1 [Sandro Botticelli](https://github.com/MatheusLazario/P7/wiki/Sandro-Botticelli)
 
 2 Fra Angelico
 
